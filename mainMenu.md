@@ -22,7 +22,7 @@ R. Install (Support for) Third Party Repos
 S. Install Software
 T. Theming
     - I really cant remember this section ... I think this may have BASIC thneming stuff but i know i created an entirely other linuxThemes repoo
-    - -... maybe this section was getting too big on it's own, so i did that 
+    - -... maybe this section was getting too big on it's own, so i did that
 X. Xmetal Batch tasks
     - my ORIGINAL idea for these scripts .. to super-automate things
     - this section I REALLY haven't paid attention to, ironically
