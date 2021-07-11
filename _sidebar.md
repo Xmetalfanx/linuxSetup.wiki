@@ -1,6 +1,7 @@
-[Home](Home.md)
-[Main Menu](mainMenu.md)
-[Main Software Section Menu](mainSoftwareMenu.md)
+- [Home](Home.md) <br />
+- [Main Menu](mainMenu.md)<br />
+- [Main Software Section Menu](mainSoftwareMenu.md)
 
 # Distro Related
-[Arch Sub Menus](archSubMenus.md)
+- [Arch Sub Menus](archSubMenus.md)
+- [Debian Sub Menu](debianSubMenu.md)
