@@ -8,10 +8,10 @@
 5. Add Archive Support 
 
 ## AUR Support Sub-Menu
-1. Display AURHelper Info
+1. Display AURHelper Info - Displays (if set) what AUR Helper (Trizen or Yay) is currently set
 2. [Sub-Menu] AUR Helper Selection Menu
 
-## AUR Selectin (for installation) Menu
+## AUR Selection (for installation) Menu
 1. Trizen 
 2. Yay 
 
