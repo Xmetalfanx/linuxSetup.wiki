@@ -1,7 +1,7 @@
 - Script Menus
-  - [Software Menu](mainSoftwareMenu.md)
-  - [Xmetal's Bulk Tasks](xmetalTasks.md)
+  - [Software Menu](mainSoftwareMenu)
+  - [Xmetal's Bulk Tasks](xmetalTasks)
   - Distros
-    - [Arch/Manjaro Menu](archSubMenu.md)
-    - [Debian Menu](debianSubMenu.md)
-    - [Fedora Menu](fedoraSubMenu.md)
+    - [Arch/Manjaro Menu](archSubMenu)
+    - [Debian Menu](debianSubMenu)
+    - [Fedora Menu](fedoraSubMenu)
