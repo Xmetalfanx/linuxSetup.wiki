@@ -14,7 +14,7 @@
         - gparted - Partitioning Tool
         - hexchat - IRC Client
         - mediainfo
-        - pavucontrol
+        - pavucontrol - Volume and Sound Controls 
         - picard - ID3 Tag Lookup Tool
         - variety - Desktop Wallpaper changer
         - youtube-dl
@@ -34,7 +34,7 @@ U. [Sub-Menu] Universal App Support
 
 ---
 
-## Web Browser Submenu
+## <a name="webbrowser"></a> Web Browser Submenu
 1. Google Chrome
 2. Chromium
 3. Firefox
