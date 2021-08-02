@@ -19,16 +19,20 @@
         - variety - Desktop Wallpaper changer
         - youtube-dl
 
-2. [Sub-Menu] Web Browsers
-3. [Sub-Menu] Office/Productivity Related Software
-4. [Sub-Menu] Multimedia Related Software
+2. [Sub-Menu] [Web Browsers](#webbrowser)
+3. [Sub-Menu] [Office/Productivity Related Software](productivity)
+4. [Sub-Menu] [Multimedia Related Software](#multimedia)
+    - [Media Organization Programs](#mediaorganizing)
+
 5. [Sub-Menu]
-6. [Sub-Menu] Shells (zsh and/or Fish)
-7. Install Build Essentials Dev packages
-8. Install/Extract Etcher
-9.  Install PlayOnLinux/Wine
-10. Install Intel Microcode support
-11. Install Java Support
+6. [Sub-Menu] Shells 
+   - zsh 
+   - Fish
+9. Install Build Essentials Dev packages
+10. Install/Extract Etcher
+11. Install PlayOnLinux/Wine
+12. Install Intel Microcode support
+13. Install Java Support
 
 U. [Sub-Menu] Universal App Support
 
@@ -42,7 +46,7 @@ U. [Sub-Menu] Universal App Support
 
 ---
 
-## Multimedia Submenu
+## <a name="multimedia"></a> Multimedia Submenu
 1. MakeMKV
 2. Audio Recorder
 3. XNViewMP
@@ -50,7 +54,7 @@ U. [Sub-Menu] Universal App Support
 5. Celluloid (formerly Gnome MPV)
 6. Strawberry Media Player
 
-### Media Organization
+### <a name="mediaorganizing"> Media Organization
 
 7. Tiny Media Manager
 8. MediaElch
@@ -59,7 +63,7 @@ K. Recent MakeMKV key Information
 
 ---
 
-## Productivity/Office Software Submenu
+## <a name="productivity"></a> Productivity/Office Software Submenu
 1. Atom Editor
 2. VSCode
 3. GitKraken
