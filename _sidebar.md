@@ -5,3 +5,8 @@
     - [Arch/Manjaro Menu](archSubMenu)
     - [Debian Menu](debianSubMenu)
     - [Fedora Menu](fedoraSubMenu)
+  - Dev Documentation 
+    - [Code Structure](codeStructure)
+    - [Installing](Installing)
+    - [Script Functions](ScriptFunctions)
+    - [Template Guide](templateGuide)
