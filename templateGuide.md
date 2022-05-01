@@ -13,6 +13,11 @@
 - Example
 
   - TODO
+  - Function
+    - installFlatpakApp - 
+      - support for Flatpaks is done inside
+      - Flathub is checked for and/or installed (since so many things come from there anyway)
+      - then the flatpak is installed
 
 ### Snaps
 
@@ -22,13 +27,16 @@
 - **snapName**, and
 - **snapType**
 - Function
-  - *installSnapApp*: `snap install (foobar) $snapName`
-    - the foobar would be `--classic` or `--beta` based on what $snapType is
+  - *installSnapApp*: `snap install $snapType $snapName`
+    - the snapType would be `--classic` or `--beta` based on what $snapType is
     - _$snapType_ has to be passed but the install line is doing what it does BASED ON $snapType ... that is why it is not in the install line
 
 * * *
 
 ## Tarball, Zip, RPM, DEB, Appimages
+
+- note: at the moment due to issues getting the exact file name, Sourceforge linked files MAY have to be hardcoded ... even if i dont like that 
+  - Github downloaded files (the code to get them ...) may have to be customized but these appear to be no problem 
 
 - function name: **_metaExternalDownload_**
   - What this function does
