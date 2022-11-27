@@ -6,6 +6,7 @@
 \- it DOES echo out those arguments in a line similar "Installing <arguments here>"
 \- it then uses the $install var to install the selected
 \- I think this is best when installing something from a default repo or AFTER the needed sources (PPA? RPMFusion? Pacman repo?) are added already.
+\- I do see an issue when passing a number of package names, where it has to stop and check if they are installed one by one.
 
 ## $install variable
 
@@ -13,17 +14,16 @@
 
 - Examples
 
+  - Arch Linux/Manjaro
+      - sudo pacman -S
   - Debian/Ubuntu
     - sudo apt install
-  - Solus
-    - sudo eopkg install
+  - Fedora
+    - sudo dnf install
   - OpenSuse
     - sudo zypper install
-  - lFedora
-    - sudo dnf install
-  - Arch Linux/Manjaro
-    - sudo pacman -S
+  - Solus
+    - sudo eopkg install
+  
 
-- all that has to be done is '$install <arguement> ', though it is better to use the installApp function that uses this variable.
-
-- this does NOT echo out anything as it's a variable and not a standalone function
+- all that has to be done is '$install <package name> '

@@ -1,6 +1,6 @@
 # dir/folder structure
 
-note: any code that can be sent to somewhere in "universal" is moved there
+note: (May 2022: this may need to be updated)
 
 - **/function**
   - arch - arch-based distro code

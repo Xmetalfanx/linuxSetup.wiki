@@ -6,7 +6,7 @@
     - [Debian Menu](debianSubMenu)
     - [Fedora Menu](fedoraSubMenu)
   - Dev Documentation 
-    - [Code Structure](codeStructure)
-    - [Installing](Installing)
-    - [Script Functions](ScriptFunctions)
-    - [Template Guide](templateGuide)
+    - [Code Structure](dev_codeStructure)
+    - [Installing](dev_Installing)
+    - [Script Functions](dev_ScriptFunctions)
+    - [Template Guide](dev_templateGuide)
