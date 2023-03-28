@@ -6,10 +6,10 @@ note: (May 2022: this may need to be updated)
   - arch - arch-based distro code
     - **/aurRelated**
       - (combining these two may be a good idea)
-      - *f_aurHelperGeneral.cfg* - functions related to
+      - *f_aurHelperGeneral.cfg* - functions related to the AUR, reading settings (if the AUR helper is set), and things of that nature
       - *f_aurHelperInstall.cfg* - actual functions to install trizen or yay
     - *arch.cfg*
-      - Sound and Archive support additions
+      - Add Sound and Archive support additions
       - Add Virtualbox
     - *archmenus.cfg* - contains menus for stuff like adding AUR support with Trizen or Yay
     - *manjaro.cfg* - code specific to manjaro and not arch
@@ -17,9 +17,10 @@ note: (May 2022: this may need to be updated)
     - *fcommandChecks.cfg*
       - wget and curl check
       - lsb related checks on the current distro
-    - *f_debianCheck.cfg, f_fedoraCheck.cfg, f_openSUSEChecks.cfg, f_ubuntuCheck.cfg* - checks distro info to determine if the distro is EOL or supported
+    - *f_debianCheck.cfg, f_fedoraCheck.cfg, f_openSUSEChecks.cfg, f_ubuntuCheck.cfg* - checks      distro info to determine if the distro is EOL or supported
   - **/debian** - Debian based distro
     - debian specific code
+      - includes what (?? my phrasing here ... like "non-free" and "contrib") is set in sources.list
   - **/fedora**
     - *f_fedora.cfg* - general/'catch all" file for Fedora related code
     - *f_fedoraMenu.cfg* - The Fedora menus
