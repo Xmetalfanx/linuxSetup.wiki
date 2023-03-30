@@ -16,7 +16,7 @@ This is made for me ... instead of going through menus, the idea is to be able t
 
   - exception - OpenSuse Tumbleweed ... a "zypper dup" is done and NOT a "zypper up"
 
-- NOTE TO SELF: consider pausing here .... some updates need a system reboot first
+- NOTE TO SELF: consider pausing here .... some updates need a system reboot first, a prompt to the user should be here
 
 ## 3 - Install third party repos
 
@@ -26,20 +26,17 @@ This is made for me ... instead of going through menus, the idea is to be able t
 
 ## 4 - (if needed) Install Codecs
 
-- Mainly for say Fedora and OpenSuse, if I recall
-  - probably Arch too come to think of it
-
 ## 5 - Install Software
 
 ### Installs software located in most distro bases
 
-    massSoftwareInstall
+- massSoftwareInstall
 
 ### Extra software not in repos (though Fish is ... OMF isn't)
 
     - vscode, XnViewMP, Tiny Media Manager, Etcher, MakeMKV
     - fish shell + Oh-My-Fish + some extras
-    	- extras: bobthefish theme
+      - extras: bobthefish theme
 
 ### 6 - Install Theming
 
