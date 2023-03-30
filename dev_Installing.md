@@ -3,9 +3,11 @@
 ## installApp function
 
 ### Goals/Description
-  - Arguments taken:
-    - it take an unlimited amount of arguments.
-    - it DOES display out those arguments in a line similar "Installing \<arguments here\>"
+
+- Arguments taken:
+  - it take an unlimited amount of arguments.
+  - it DOES display out those arguments in a line similar "Installing \<arguments here\>"
+
 - Function tasks:
   - it uses the *\$install* var to install the selected package
     - $install is assigned based on the pmanager variable
@@ -21,7 +23,6 @@
     - I cant remember why this is the case but each argument in the list passed to *installApp* has to be in seperate double quotes for the checking part of *installApp*
       - ... otherwise it's all detected as one single string, I think.
 
-
 ---
 
 ## $install variable
@@ -29,7 +30,7 @@
 - This is based on the package manager detected
   - Examples
     - Arch Linux/Manjaro
-        - `sudo pacman -S`
+      - `sudo pacman -S`
     - Debian/Ubuntu
       - `sudo apt install`
     - Fedora
