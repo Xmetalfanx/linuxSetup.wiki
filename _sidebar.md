@@ -6,7 +6,6 @@
     - [Installing](dev_Installing)
     - [Template Guide](dev_templateGuide)
     - [Script Functions](dev_ScriptFunctions)
-    - Script Path
       1. [Intial Tasks](dev_functions_1intial.md)
       2. [Obtaining Information about system](dev_functions_2ObtainingInfo..md)
       3. [Determining Distrobution](dev_functions_3Determine_Distro.md)
