@@ -1,10 +1,12 @@
 # Main Menu
 
 ### General tasks
+
 1. Update Your System (includes checks for Flatpak and Snap updates)
 2. Optimize Mirrors
 
 ### Distro Specific
+
 - Specific tasks for the distro bases in question
 
 3. Arch Based
@@ -18,7 +20,8 @@
 C. Install Third Party Codecs
 I. Display Info detected by the scripts
 R. Install (Support for) Third Party Repos
-   - Two I know I have in this section are "RPM Fusion" repos for Fedora and "Packman" for OpenSUSE
+
+- Two I know I have in this section are "RPM Fusion" repos for Fedora and "Packman" for OpenSUSE
 S. Install Software
 T. Theming
     - I really cant remember this section ... I think this may have BASIC thneming stuff but i know i created an entirely other linuxThemes repo
