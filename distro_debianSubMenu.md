@@ -2,7 +2,8 @@
 
 2. Install Intel Microcode Package
 3. Install Archive Support
-4. (test) Check for contrib and non-free section in sources.list
+4. Add a few useful packages including Synaptic
 5. (test) Check/Add if not there, sudo permissions, for the current user
+6. Check/Add if not there, sudo permissions, for the current user
 
 B. Bulk Debian Tasks

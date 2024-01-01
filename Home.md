@@ -13,3 +13,7 @@ I will not name all the distros supported, but basically supported distro BASES 
 - Fedora
 - Solus
 - Ubuntu
+
+## Scripts/Menu explained
+
+[Main Menu](mainMenu.md)
