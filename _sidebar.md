@@ -1,5 +1,5 @@
 - Script Menus
-  - [Software Menu](mainSoftwareMenu)
+  - [Software Menu](main-software-menu)
   - [Xmetal's Bulk Tasks](xmetalTasks)
   - Dev Documentation
     - [Code Structure](dev_codeStructure)
@@ -11,9 +11,9 @@
       3. [Determining Distrobution](dev_functions_3Determine_Distro)
       4. [More Specific Checks/Info gathering](dev_functions_4MoreSpecificChecks)
   - Distros
-    - [Arch/Manjaro Menu](/submenu-distro-arch.md)
-    - [Debian Menu](/submenu-distro-debian.md)
-    - [Fedora Menu](/submenu-distro-fedora.md)
-    - [openSUSE Menu](/submenu-distro-opensuse.md)
-    - [Ubuntu Menu](/submenu-distro-ubuntu.md)
-  - [Cleanup Menu](/submenu-cleanup.md)
+    - [Arch/Manjaro Menu](submenu-distro-arch)
+    - [Debian Menu](submenu-distro-debian)
+    - [Fedora Menu](submenu-distro-fedora)
+    - [openSUSE Menu](submenu-distro-opensuse)
+    - [Ubuntu Menu](submenu-distro-ubuntu)
+  - [Cleanup Menu](submenu-cleanup)
