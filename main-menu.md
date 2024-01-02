@@ -9,13 +9,13 @@
 
 - Specific tasks for the distro bases in question
 
-3. [Arch Based](distro_archSubMenu.md)
+1. [Arch Based](submenu-distro-arch.md)
     - includes Manjaro support
-4. [Debian](distro_debianSubMenu.md)
-5. [Fedora](distro_fedoraSubMenu.md)
-6. [OpenSUSE](distro_opensuseSubMenu.md)
-7. Ubuntu
-8. Cleanup
+2. [Debian](submenu-distro-debian.md)
+3. [Fedora](submenu-distro-fedora.md)
+4. [OpenSUSE](submenu-distro-opensuse.md)
+5. [Ubuntu](submenu-distro-ubuntu.md)
+6. [Cleanup](submenu-cleanup.md)
 
 C. Install Third Party Codecs
 I. Display Info detected by the scripts

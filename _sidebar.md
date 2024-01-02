@@ -11,6 +11,9 @@
       3. [Determining Distrobution](dev_functions_3Determine_Distro)
       4. [More Specific Checks/Info gathering](dev_functions_4MoreSpecificChecks)
   - Distros
-    - [Arch/Manjaro Menu](distro_archSubMenu)
-    - [Debian Menu](distro_debianSubMenu)
-    - [Fedora Menu](distro_fedoraSubMenu)
+    - [Arch/Manjaro Menu](/submenu-distro-arch.md)
+    - [Debian Menu](/submenu-distro-debian.md)
+    - [Fedora Menu](/submenu-distro-fedora.md)
+    - [openSUSE Menu](/submenu-distro-opensuse.md)
+    - [Ubuntu Menu](/submenu-distro-ubuntu.md)
+  - [Cleanup Menu](/submenu-cleanup.md)

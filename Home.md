@@ -16,4 +16,4 @@ I will not name all the distros supported, but basically supported distro BASES 
 
 ## Scripts/Menu explained
 
-[Main Menu](mainMenu.md)
+[Main Menu](main-menu.md)
