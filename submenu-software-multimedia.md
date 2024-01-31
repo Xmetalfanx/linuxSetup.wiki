@@ -1,4 +1,6 @@
 1.  [Sub-Menu] Install MakeMVV
+    1.  Compile, Make and Install MakeMKV from official tarballs
+    2.  Install MakeMKV Flatpak 
 2.  Install Audio Recorder
 3.  Install XNViewXP
 4.  [Media Player] Install Deadbeef

@@ -1,6 +1,6 @@
 # More Specific Checks
 
-## getDesktopInfoInxi function called
+## getDesktopInfo function called
 
 - This is the code from Screenfetch and it's in /functions/info/f_desktopDetection.cfg
 
