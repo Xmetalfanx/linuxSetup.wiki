@@ -17,3 +17,9 @@
     - [openSUSE Menu](submenu-distro-opensuse)
     - [Ubuntu Menu](submenu-distro-ubuntu)
   - [Cleanup Menu](submenu-cleanup)
+  - Software Menus
+    - [Web Browsers](submenu-software-browser)
+    - [Multimedia Related](submenu-software-multimedia)
+    - [Productivty](submenu-software-productivity)
+    - [Shell](submenu-software-shell)
+    - [System Tools](submenu-software-system)
