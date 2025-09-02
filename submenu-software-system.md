@@ -8,4 +8,4 @@
 6. Install Java support
 7. Install Stacer
 8. Install AppImageLauncher
-9.  Install Czhawka 4.1.0 (some newer versions need gtk4 packages, that not all distros have)
+9.  Install Czhawka 4.1.0
